@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+
+  <!-- Homepage -->
+  <url>
+    <loc>https://lumierebeauty.ae/</loc>
+    <lastmod>2026-07-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lumierebeauty.ae/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://lumierebeauty.ae/ar/" />
+    <image:image>
+      <image:loc>https://lumierebeauty.ae/images/hero.png</image:loc>
+      <image:title>Lumière Beauty - Luxury Dubai Beauty Spa Interior</image:title>
+      <image:caption>Premium beauty and wellness spa interior in Dubai with rose gold accents and luxury amenities</image:caption>
+      <image:geo_location>Dubai, United Arab Emirates</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://lumierebeauty.ae/images/spa-treatment.png</image:loc>
+      <image:title>Luxury Spa Treatment in Dubai</image:title>
+      <image:caption>Professional spa and beauty treatment services across the UAE</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://lumierebeauty.ae/images/beauty-products.png</image:loc>
+      <image:title>Premium Beauty Products UAE</image:title>
+      <image:caption>Curated premium beauty and wellness products available in the UAE</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://lumierebeauty.ae/images/wellness.png</image:loc>
+      <image:title>Wellness Spa Experience Dubai</image:title>
+      <image:caption>Holistic wellness and relaxation spa experiences in Dubai</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://lumierebeauty.ae/images/dubai-skyline.png</image:loc>
+      <image:title>Dubai Skyline at Golden Hour</image:title>
+      <image:caption>Beautiful Dubai skyline representing the luxury lifestyle of UAE beauty and wellness</image:caption>
+    </image:image>
+  </url>
+
+  <!-- Section Deep Links -->
+  <url>
+    <loc>https://lumierebeauty.ae/#about</loc>
+    <lastmod>2026-07-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://lumierebeauty.ae/#services</loc>
+    <lastmod>2026-07-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <url>
+    <loc>https://lumierebeauty.ae/#gallery</loc>
+    <lastmod>2026-07-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://lumierebeauty.ae/#locations</loc>
+    <lastmod>2026-07-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <url>
+    <loc>https://lumierebeauty.ae/#testimonials</loc>
+    <lastmod>2026-07-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+
+  <url>
+    <loc>https://lumierebeauty.ae/#contact</loc>
+    <lastmod>2026-07-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+</urlset>
